@@ -7,3 +7,5 @@ organism-->like Header that is combination of atoms and molecules
 
 **Design Systems**
 like Carbon, Fluent UI
+
+reset css with normalize-scss
