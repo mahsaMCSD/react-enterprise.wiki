@@ -9,3 +9,8 @@ organism-->like Header that is combination of atoms and molecules
 like Carbon, Fluent UI
 
 reset css with normalize-scss
+
+**stylelint**
+npm install --save-dev stylelint-prettier prettier
+npm install --save-dev stylelint-config-prettier
+npm install --save-dev stylelint-config-sass-guidelines
